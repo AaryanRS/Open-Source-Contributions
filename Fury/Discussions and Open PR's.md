@@ -5,8 +5,9 @@ This file tracks the discussions I’ve participated in and the pull requests I�
 ---
 
 ### 🔄 Open PRs
-- [PR #1359](https://github.com/fury-gl/fury/pull/1359) – In need of per-streamline linewidth #860 ✅
+- [PR #1359](https://github.com/fury-gl/fury/pull/1359) – In need of per-streamline linewidth
 - [PR #1422](https://github.com/fury-gl/fury/pull/1422) - BF: Update timeline when adding child animation
+- [PR #1438](https://github.com/fury-gl/fury/pull/1438) - NF: Add Dynamic resizing to Panel2D⁠
 
 
 ---
@@ -20,6 +21,6 @@ This file tracks the discussions I’ve participated in and the pull requests I�
 - [Discussion #1391](https://github.com/fury-gl/fury/issues/1391) - The streamline API does update outline_thickness.
 - [Discussion #1403](https://github.com/fury-gl/fury/issues/1403) - Padding and Margin across UI
 - [Discussion #1417](https://github.com/fury-gl/fury/issues/1417) - Timeline duration stays stale when adding a child animation
-- [Discussion #1423](https://github.com/fury-gl/fury/issues/1423) - Panel2D requires dynamic resize.
+- [Discussion #1423](https://github.com/fury-gl/fury/issues/1423) - Panel2D requires dynamic resize. 
 
 ---
