@@ -4,7 +4,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 
 ---
 
-### ✅ PRs Merged
+### ✅ PRs Merged Status
 - [PR #1547](https://github.com/holoviz/datashader/pull/1547) – Cleaned Ruff Findings across the Datashader codebase chore: Run ruff lint for codebase ✅
 - [PR #1552](https://github.com/holoviz/datashader/pull/1552) - Fixed: Preserving alpha from callable colormaps.✅
 -  [PR #1544](https://github.com/holoviz/datashader/pull/1544) – Fixed: Summary being Sensitive with cvs.line and line_width and more 
