@@ -21,5 +21,5 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [Discussion #8959](https://github.com/holoviz/panel/issues/8959) – Issues with scrollbar use in Page template main area
 - [Discussion #9048](https://github.com/holoviz/panel/issues/9048) - Matplotlib plots in a HoloMap or DynamicMap are twice the size of the same plot without widgets
 - [Discussion #9021](https://github.com/holoviz/panel/issues/9021) - Widget sometimes stuck in loading state
-
+- [Discussion #8647](https://github.com/holoviz/panel/issues/8647) - Hide the Traceback stack trace in the browser for errors during app initialization
 ---
