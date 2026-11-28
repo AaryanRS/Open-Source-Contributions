@@ -4,7 +4,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 
 ---
 
-### ✅ PRs Merged
+### ✅ PRs Merged Status
 - [PR #1359](https://github.com/fury-gl/fury/pull/1359) – In need of per-streamline linewidth ✅ 
 -    [PR #1422](https://github.com/fury-gl/fury/pull/1422) - BF: Update timeline when adding child animation
 -  [PR #1438](https://github.com/fury-gl/fury/pull/1438) - NF: Add Dynamic resizing to Panel2D⁠
