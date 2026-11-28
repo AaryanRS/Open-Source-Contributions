@@ -1,17 +1,25 @@
-# `𝙿𝚁𝚜 𝙼𝚎𝚛𝚐𝚎𝚍 𝚊𝚗𝚍 𝙸𝚜𝚜𝚞𝚎𝚜 𝚂𝚘𝚕𝚟𝚎𝚍`
+# `𝙿𝚁𝚜 𝙼𝚎𝚛𝚐𝚎𝚍, 𝙸𝚜𝚜𝚞𝚎𝚜 𝚂𝚘𝚕𝚟𝚎𝚍 and Discussions`
 
 This file tracks the pull requests that have been merged and the issues I’ve helped solve across Panel.
 
 ---
 
-### ✅ PRs Merged
-- [PR #788](https://github.com/panel-extensions/panel-material-ui/pull/788) – Fixed Page main scrollbar positioning
-- [PR #8909](https://github.com/holoviz/panel/pull/8909) – Fixed: AutocompleteInput non-string values
-- [PR #9046](https://github.com/holoviz/panel/pull/9049) - Fixed: Matplotlib plots now render in same size in HoloViews
+### ✅ PRs Merged Status
+- [PR #788](https://github.com/panel-extensions/panel-material-ui/pull/788) – Fixed Page main scrollbar positioning ✅
+- [PR #8909](https://github.com/holoviz/panel/pull/8909) – Fixed: AutocompleteInput non-string values ✅
+- [PR #9046](https://github.com/holoviz/panel/pull/9049) - Fixed: Matplotlib plots now render in same size in HoloViews ✅
 
 ---
 
 ### 🛠️ Issues Solved with Discussions
 - []() - 
+
+---
+
+### 🗣️ Discussions
+- [Discussion #8878](https://github.com/holoviz/panel/issues/8878) – Error raised when setting arbitrary non-string values in AutoCompleteInput with `restrict=False`
+- [Discussion #8959](https://github.com/holoviz/panel/issues/8959) – Issues with scrollbar use in Page template main area
+- [Discussion #9048](https://github.com/holoviz/panel/issues/9048) - Matplotlib plots in a HoloMap or DynamicMap are twice the size of the same plot without widgets
+- [Discussion #9021](https://github.com/holoviz/panel/issues/9021) - Widget sometimes stuck in loading state
 
 ---
