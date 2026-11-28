@@ -18,7 +18,7 @@ Here I document the organisations I’ve contributed to, along with links to the
 | Organisation | Folder Path | Stats |
 |--------------|------|-------|
 | [![Fury](https://img.shields.io/badge/Fury-FAF3E0?style=for-the-badge)](https://fury.gl) | [Fury](./Fury) | PR's Merged – 1<br>Discussions – 9 |
-| [![HoloViz](https://img.shields.io/badge/HoloViz-FAF3E0?style=for-the-badge)](https://holoviz.org/) | [HoloViz](./Holoviz) | PR's Merged – 5<br>Discussions – 12 |
+| [![HoloViz](https://img.shields.io/badge/HoloViz-FAF3E0?style=for-the-badge)](https://holoviz.org/) | [HoloViz](./Holoviz) | PR's Merged – 5<br>Discussions – 13 |
 | [![Bokeh](https://img.shields.io/badge/Bokeh-FAF3E0?style=for-the-badge)](https://bokeh.org/) |[Bokeh](./Bokeh) | PR's Merged – 0<br>Discussions – 0 |
 
 
