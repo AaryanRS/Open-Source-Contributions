@@ -6,6 +6,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 
 ### ✅ PRs Merged Status
 
+- [PR #15887](https://github.com/bokeh/bokeh/pull/15887) - BUG: Changed disabled Switch styling []
 
 ---
 
@@ -15,5 +16,5 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 ---
 
 ### 🗣️ Discussions
-- []() – 
+- [Discussion #15859](https://github.com/bokeh/bokeh/issues/15859) – Disabled Switch looks the same as an inactive one
 ---
