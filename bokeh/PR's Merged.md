@@ -7,6 +7,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 ### ✅ PRs Merged Status
 
 - [PR #15887](https://github.com/bokeh/bokeh/pull/15887) - BUG: Changed disabled Switch styling []
+- [PR #15931](https://github.com/bokeh/bokeh/pull/15931) - Disabled Switch — New Design & Behaviour []
 
 ---
 
