@@ -6,7 +6,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 
 ### ✅ PRs Merged Status
 - [PR #2260](https://github.com/holoviz/lumen/pull/2260) – Fixed: Export FunctionTool Calls in Notebooks []
-- [PR #2524](https://github.com/holoviz/lumen/pull/2524) - Fix gridded map time slider test
+- [PR #2524](https://github.com/holoviz/lumen/pull/2524) - Fix gridded map time slider test []
 
 ---
 
