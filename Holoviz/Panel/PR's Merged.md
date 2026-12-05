@@ -23,4 +23,5 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [Discussion #9021](https://github.com/holoviz/panel/issues/9021) - Widget sometimes stuck in loading state
 - [Discussion #8586](https://github.com/holoviz/panel/issues/8589) - Browser JS Heap usage not cleared up when widget is removed
 - [Discussion #8647](https://github.com/holoviz/panel/issues/8647) - Hide the Traceback stack trace in the browser for errors during app initialization
+- [Discussion #8510](https://github.com/holoviz/panel/issues/8510) - Dynamic components in templates do not update in Panel 1.8.x (CSS + object updates broken) (Regression from 1.7.5)
 ---
