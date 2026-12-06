@@ -12,7 +12,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 ---
 
 ### 🛠️ Issues Solved with Discussions
-- []() - 
+- [Issue #8510](https://github.com/holoviz/panel/issues/8510) - Reproduced the Issue to inform that it has been fixed in latest PR. 
 
 ---
 
