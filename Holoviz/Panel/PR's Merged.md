@@ -8,6 +8,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [PR #788](https://github.com/panel-extensions/panel-material-ui/pull/788) – Fixed Page main scrollbar positioning ✅
 - [PR #8909](https://github.com/holoviz/panel/pull/8909) – Fixed: AutocompleteInput non-string values ✅
 - [PR #9046](https://github.com/holoviz/panel/pull/9049) - Fixed: Matplotlib plots now render in same size in HoloViews ✅
+- [PR #9278](https://github.com/holoviz/panel/pull/9278) - Fixed: MaterialTemplate main content sizing ✅
 
 ---
 
@@ -24,4 +25,6 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [Discussion #8586](https://github.com/holoviz/panel/issues/8589) - Browser JS Heap usage not cleared up when widget is removed
 - [Discussion #8647](https://github.com/holoviz/panel/issues/8647) - Hide the Traceback stack trace in the browser for errors during app initialization
 - [Discussion #8510](https://github.com/holoviz/panel/issues/8510) - Dynamic components in templates do not update in Panel 1.8.x (CSS + object updates broken) (Regression from 1.7.5)
+- [Discussion #8448](https://github.com/holoviz/panel/issues/8448) - Figure layout height computation when **X axis label** is added behave weirdly in MaterialTemplate
+
 ---
