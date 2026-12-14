@@ -6,7 +6,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 
 ### ✅ PRs Merged Status
 - [PR #1359](https://github.com/fury-gl/fury/pull/1359) – In need of per-streamline linewidth ✅ 
--    [PR #1422](https://github.com/fury-gl/fury/pull/1422) - BF: Update timeline when adding child animation
+-    [PR #1422](https://github.com/fury-gl/fury/pull/1422) - BF: Update timeline when adding child animation ✅
 -  [PR #1438](https://github.com/fury-gl/fury/pull/1438) - NF: Add Dynamic resizing to Panel2D ✅⁠
 
 ---
@@ -27,5 +27,5 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [Discussion #1403](https://github.com/fury-gl/fury/issues/1403) - Padding and Margin across UI
 - [Discussion #1417](https://github.com/fury-gl/fury/issues/1417) - Timeline duration stays stale when adding a child animation
 - [Discussion #1423](https://github.com/fury-gl/fury/issues/1423) - Panel2D requires dynamic resize. 
-
+- [Discussion #1455](https://github.com/fury-gl/fury/issues/1455) - remove_animations() leaves the inherited record callback on removed children
 ---
