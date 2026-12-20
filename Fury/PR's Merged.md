@@ -29,4 +29,5 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [Discussion #1417](https://github.com/fury-gl/fury/issues/1417) - Timeline duration stays stale when adding a child animation
 - [Discussion #1423](https://github.com/fury-gl/fury/issues/1423) - Panel2D requires dynamic resize. 
 - [Discussion #1455](https://github.com/fury-gl/fury/issues/1455) - remove_animations() leaves the inherited record callback on removed children
+- [Discussion #1464](https://github.com/fury-gl/fury/issues/1464) - Scalable Keyframes for high number actors.
 ---
