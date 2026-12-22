@@ -9,6 +9,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [PR #1422](https://github.com/fury-gl/fury/pull/1422) - BF: Update timeline when adding child animation ✅
 -  [PR #1438](https://github.com/fury-gl/fury/pull/1438) - NF: Add Dynamic resizing to Panel2D ✅
 -  [PR #1463](https://github.com/fury-gl/fury/pull/1463) - BF: Clear inherited callbacks on animation removal⁠ ✅
+-  [PR #1489](https://github.com/fury-gl/fury/pull/1489) - ENH: use binary search for keyframe timestamp lookup
 
 ---
 
@@ -30,4 +31,5 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [Discussion #1423](https://github.com/fury-gl/fury/issues/1423) - Panel2D requires dynamic resize. 
 - [Discussion #1455](https://github.com/fury-gl/fury/issues/1455) - remove_animations() leaves the inherited record callback on removed children
 - [Discussion #1464](https://github.com/fury-gl/fury/issues/1464) - Scalable Keyframes for high number actors.
+- [Discussion #1470](https://github.com/fury-gl/fury/issues/1470) - Use binary search for keyframe timestamp lookup
 ---
