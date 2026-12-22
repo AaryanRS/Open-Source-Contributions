@@ -9,7 +9,7 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [PR #1422](https://github.com/fury-gl/fury/pull/1422) - BF: Update timeline when adding child animation ✅
 -  [PR #1438](https://github.com/fury-gl/fury/pull/1438) - NF: Add Dynamic resizing to Panel2D ✅
 -  [PR #1463](https://github.com/fury-gl/fury/pull/1463) - BF: Clear inherited callbacks on animation removal⁠ ✅
--  [PR #1489](https://github.com/fury-gl/fury/pull/1489) - ENH: use binary search for keyframe timestamp lookup
+-  [PR #1489](https://github.com/fury-gl/fury/pull/1489) - ENH: use binary search for keyframe timestamp lookup ✅
 
 ---
 
