@@ -32,4 +32,5 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [Discussion #1455](https://github.com/fury-gl/fury/issues/1455) - remove_animations() leaves the inherited record callback on removed children
 - [Discussion #1464](https://github.com/fury-gl/fury/issues/1464) - Scalable Keyframes for high number actors.
 - [Discussion #1470](https://github.com/fury-gl/fury/issues/1470) - Use binary search for keyframe timestamp lookup
+- [Discussion #1471](https://github.com/fury-gl/fury/issues/1471) - Make Animation.set_keyframes linear in the number of keyframes
 ---
