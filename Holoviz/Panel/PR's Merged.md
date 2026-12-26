@@ -27,4 +27,6 @@ This file tracks the pull requests that have been merged and the issues I’ve h
 - [Discussion #8510](https://github.com/holoviz/panel/issues/8510) - Dynamic components in templates do not update in Panel 1.8.x (CSS + object updates broken) (Regression from 1.7.5)
 - [Discussion #8448](https://github.com/holoviz/panel/issues/8448) - Figure layout height computation when **X axis label** is added behave weirdly in MaterialTemplate
 
+Opened a Issue [#9471](https://github.com/holoviz/panel/issues/9471) - Full unit test suite and Pyright typecheck fail on main
+
 ---
